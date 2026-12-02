@@ -286,14 +286,14 @@ nav[data-toggle="toc"] {
   top: 5rem;
 
   .nav .nav > li > a {
-    font-size: 0.72rem;
+    font-size: 0.8rem;
   }
 
   .nav > li > a {
     font-family: var(--font-sans);
     letter-spacing: 0.02em;
     color: var(--global-text-color-light);
-    font-size: 0.72rem;
+    font-size: 0.8rem;
     transition: var(--transition-fast);
 
     &:hover {
@@ -306,7 +306,7 @@ nav[data-toggle="toc"] {
     font-family: var(--font-sans);
     color: var(--global-theme-color);
     border-left-color: var(--global-theme-color);
-    font-size: 0.72rem;
+    font-size: 0.8rem;
 
     &:hover {
       color: var(--global-hover-color);

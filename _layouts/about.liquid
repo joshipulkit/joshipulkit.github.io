@@ -2,7 +2,7 @@
 layout: default
 ---
 <div class="post">
-  <section class="hero reveal">
+  <section class="hero">
     <div class="hero__copy">
       {% if page.profile.kicker %}
         <p class="hero__kicker">{{ page.profile.kicker }}</p>
@@ -45,37 +45,37 @@ layout: default
   <hr class="hero__rule">
 
   <article>
-    <div class="hero__body reveal">{{ content }}</div>
+    <div class="hero__body">{{ content }}</div>
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
-      <h2 class="section-heading reveal" style="--peak-pos: 22%">
+      <h2 class="section-heading" style="--peak-pos: 22%">
         <a href="{{ '/news/' | relative_url }}">News</a>
         <a class="section-heading__more" href="{{ '/news/' | relative_url }}">See all →</a>
       </h2>
-      <div class="reveal">{% include news.liquid limit=true %}</div>
+      <div>{% include news.liquid limit=true %}</div>
     {% endif %}
 
     <!-- Latest posts -->
     {% if page.latest_posts and page.latest_posts.enabled %}
-      <h2 class="section-heading reveal" style="--peak-pos: 52%">
+      <h2 class="section-heading" style="--peak-pos: 52%">
         <a href="{{ '/blog/' | relative_url }}">Latest Posts</a>
         <a class="section-heading__more" href="{{ '/blog/' | relative_url }}">See all →</a>
       </h2>
-      <div class="reveal">{% include latest_posts.liquid %}</div>
+      <div>{% include latest_posts.liquid %}</div>
     {% endif %}
 
     <!-- Selected papers -->
     {% if page.selected_papers %}
-      <h2 class="section-heading reveal" style="--peak-pos: 82%">
+      <h2 class="section-heading" style="--peak-pos: 82%">
         <a href="{{ '/publications/' | relative_url }}">Selected Publications</a>
         <a class="section-heading__more" href="{{ '/publications/' | relative_url }}">See all →</a>
       </h2>
-      <div class="reveal">{% include selected_papers.liquid %}</div>
+      <div>{% include selected_papers.liquid %}</div>
     {% endif %}
 
     {% if site.contact_note %}
-      <p class="reveal mono-label" style="margin-top: 3rem;">{{ site.contact_note }}</p>
+      <p class="mono-label" style="margin-top: 3rem;">{{ site.contact_note }}</p>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}

@@ -172,41 +172,19 @@
   text-decoration: none !important;
   transition: var(--transition-fast);
 
-  &::before {
-    content: "";
-    position: absolute;
-    left: -1px;
-    top: -1px;
-    bottom: -1px;
-    width: 3px;
-    border-radius: 8px 0 0 8px;
-    background: var(--global-theme-color);
-    transform: scaleY(0);
-    transform-origin: top center;
-    transition: var(--transition-fast);
+  // An odd number of leads would leave a hole in the grid: the newest takes the full row.
+  &:first-child:nth-last-child(odd) {
+    grid-column: 1 / -1;
   }
 
   &:hover {
     border-color: var(--global-theme-color);
     background-color: var(--global-surface-color);
 
-    &::before {
-      transform: scaleY(1);
-    }
-
     .featured-lead__title {
       color: var(--global-theme-color);
     }
   }
-}
-
-.featured-lead__eyebrow {
-  font-family: var(--font-sans);
-  font-size: 0.66rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--global-oxide-color);
-  margin: 0 0 0.5rem;
 }
 
 .featured-lead__title {
@@ -228,8 +206,8 @@
 
 .featured-lead__meta {
   font-family: var(--font-sans);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
   color: var(--global-text-color-light);
   margin: 0;
 }
@@ -413,10 +391,6 @@ ol.bibliography > li {
   &:hover {
     background-color: var(--global-surface-color);
 
-    &::before {
-      transform: scaleY(1);
-    }
-
     .title {
       color: var(--global-theme-color);
     }
@@ -424,5 +398,37 @@ ol.bibliography > li {
 
   .title {
     transition: color 0.15s ease;
+  }
+}
+
+.post-list__title {
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: 0 0 0.4rem;
+}
+
+/* Post reading column: a real measure, and headings that belong to what follows */
+.post-content #markdown-content {
+  max-width: 36rem;
+
+  p,
+  li {
+    line-height: 1.65;
+  }
+
+  h2 {
+    margin: 2.75rem 0 0.75rem;
+  }
+
+  h3 {
+    margin: 2rem 0 0.5rem;
+  }
+}
+
+/* With a sidebar TOC on screen, the inline copy is a duplicate; phones keep it (the sidebar is hidden there). */
+@media (min-width: 576px) {
+  .col-sm-9 #table-of-contents,
+  .col-sm-9 #table-of-contents + hr {
+    display: none;
   }
 }

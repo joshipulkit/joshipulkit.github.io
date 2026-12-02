@@ -15,7 +15,7 @@
   @media (max-width: 575.98px) {
     grid-template-columns: 1fr;
     row-gap: 1.5rem;
-    padding: 2.5rem 0 1.5rem;
+    padding: 0.5rem 0 1.5rem;
   }
 }
 
@@ -71,12 +71,18 @@
 
 .hero__social {
   display: flex;
-  gap: 0.85rem;
+  flex-wrap: wrap;
+  gap: 0.3rem;
   align-items: center;
   margin-top: 0.5rem;
+  margin-left: -0.35rem;
   font-size: 1.05rem;
 
   a {
+    display: inline-grid;
+    place-items: center;
+    min-width: 2rem;
+    min-height: 2rem;
     color: var(--global-text-color);
     transition: var(--transition-fast);
 
@@ -110,6 +116,11 @@
     object-fit: cover;
     display: block;
   }
+}
+
+/* Bio under the hero: hold a readable measure instead of the full container */
+.hero__body {
+  max-width: 36rem;
 }
 
 /* Hairline separator below the hero */

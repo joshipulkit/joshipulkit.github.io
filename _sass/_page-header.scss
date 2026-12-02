@@ -9,6 +9,10 @@
   margin: 3.25rem 0 2rem;
   padding-bottom: 0;
   border-bottom: 0;
+
+  @media (max-width: 575.98px) {
+    margin-top: 0.5rem;
+  }
 }
 
 .post > .post-header .post-title {

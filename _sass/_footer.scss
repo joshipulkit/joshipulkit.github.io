@@ -4,8 +4,8 @@
 
 .footer--mono {
   font-family: var(--font-sans);
-  font-size: 0.72rem;
-  letter-spacing: 0.03em;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
   background-color: var(--global-footer-bg-color);
   border-top: 1px solid var(--global-divider-color);
 }
@@ -16,8 +16,8 @@
   justify-content: space-between;
   flex-wrap: wrap;
   gap: 0.5rem 1.25rem;
-  padding-top: 0.6rem;
-  padding-bottom: 0.6rem;
+  padding-top: 1.5rem;
+  padding-bottom: 1.75rem;
   color: var(--global-footer-text-color);
 }
 
@@ -49,6 +49,7 @@
   text-decoration: none;
   position: relative;
   transition: color 0.15s ease;
+  padding: 0.35rem 0;
 
   &:hover {
     color: var(--global-theme-color);

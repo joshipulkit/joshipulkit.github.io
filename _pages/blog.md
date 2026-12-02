@@ -52,8 +52,7 @@ pagination:
         {% assign read_time = post.feed_content | strip_html | number_of_words | divided_by: 180 | plus: 1 %}
       {% endif %}
       <a class="featured-lead" href="{{ post.url | relative_url }}">
-        <p class="featured-lead__eyebrow">Featured</p>
-        <h3 class="featured-lead__title">{{ post.title }}</h3>
+        <h2 class="featured-lead__title">{{ post.title }}</h2>
         <p class="featured-lead__desc">{{ post.description }}</p>
         <p class="featured-lead__meta">{{ read_time }} min read · {{ post.date | date: '%B %Y' }}</p>
       </a>
@@ -70,6 +69,7 @@ pagination:
     {% endif %}
 
     {% for post in postlist %}
+    {% if post.featured %}{% continue %}{% endif %}
 
     {% if post.external_source == blank %}
       {% assign read_time = post.content | number_of_words | divided_by: 180 | plus: 1 %}
@@ -87,7 +87,7 @@ pagination:
 <div class="row">
           <div class="col-sm-9">
 {% endif %}
-        <h3>
+        <h2 class="post-list__title">
         {% if post.redirect == blank %}
           <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
         {% elsif post.redirect contains '://' %}
@@ -98,7 +98,7 @@ pagination:
         {% else %}
           <a class="post-title" href="{{ post.redirect | relative_url }}">{{ post.title }}</a>
         {% endif %}
-      </h3>
+      </h2>
       <p>{{ post.description }}</p>
       <p class="post-meta">
         {{ read_time }} min read &nbsp; &middot; &nbsp;

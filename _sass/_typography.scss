@@ -77,6 +77,16 @@ h2 {
   letter-spacing: -0.015em;
 }
 
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
 p,
 h1,
 h2,
