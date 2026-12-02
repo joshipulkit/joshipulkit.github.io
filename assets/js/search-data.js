@@ -23,9 +23,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-research",
-          title: "Research",
-          description: "Current research directions, methods, and software work.",
+        },{id: "nav-research-interests",
+          title: "Research Interests",
+          description: "The questions I work on and why they matter.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -178,21 +178,26 @@ ninja.data = [{
           section: "News",},{id: "news-a-comprehensive-overview-of-density-functional-theory-is-now-available-in-the-blog-section",
           title: 'A comprehensive overview of density functional theory is now available in the blog...',
           description: "",
-          section: "News",},{id: "projects-density-functional-embedding",
-          title: 'Density Functional Embedding',
-          description: "embedding theory for realistic materials and condensed-phase chemistry",
+          section: "News",},{id: "projects-molecules-and-materials-under-light",
+          title: 'Molecules and materials under light',
+          description: "spectroscopy, excited states, and electron dynamics in real time",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_density-functional-embedding/";
-            },},{id: "projects-negative-ion-resonances",
-          title: 'Negative Ion Resonances',
-          description: "temporary anions, metastable states, and open-shell interactions",
+              window.location.href = "/projects/1_light/";
+            },},{id: "projects-electrons-at-metal-nanoparticles-and-interfaces",
+          title: 'Electrons at metal nanoparticles and interfaces',
+          description: "screening, local fields, and embedding from clusters to millions of atoms",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_negative-ion-resonances/";
-            },},{id: "projects-intermolecular-interactions",
-          title: 'Intermolecular Interactions',
-          description: "beyond-RPA corrections for noncovalent interactions in open- and closed-shell dimers",
+              window.location.href = "/projects/2_nano/";
+            },},{id: "projects-electron-driven-chemistry-and-weak-interactions",
+          title: 'Electron-driven chemistry and weak interactions',
+          description: "temporary anions, radicals, and the forces between molecules",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_intermolecular-interactions/";
+              window.location.href = "/projects/3_electron/";
+            },},{id: "projects-accurate-and-scalable-electronic-structure-methods",
+          title: 'Accurate and scalable electronic-structure methods',
+          description: "many-body theory, machine-learned functionals, and software",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_methods/";
             },},{id: "teachings-quantum-chemistry",
           title: 'Quantum Chemistry',
           description: "",
