@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Developing scalable electronic structure methods for realistic materials and spectroscopy-driven applications.
+subtitle: Electronic-structure methods for molecules, nanoparticles and their response to light.
 
 profile:
   align: right
@@ -31,8 +31,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-My research is in density functional theory and many-body electronic-structure methods, particularly the regimes where standard approximations are stretched thin: open-shell interactions, long-range and periodic electrostatics in nanomaterials, and metastable states such as temporary anions.
+I am a theoretical chemist. I work out how electrons in molecules and materials respond to light, to electric fields and to each other, and I write the methods and software needed to calculate that response reliably. The cases I find most interesting are the ones where standard density functional theory gives the wrong answer: molecules with unpaired electrons, molecules that hold an extra electron only briefly, and metal nanoparticles too large for a quantum-mechanical calculation.
 
-Recent work: a [JPCL cover article](https://doi.org/10.1021/acs.jpclett.4c00717) (Ghosal, Joshi, Voora) on nonlocal exchange-correlation potentials for negative ion resonances, and a [JCP paper](https://doi.org/10.1063/5.0180526) (Joshi, Voora) introducing perturbative singles corrections (RPAS) that improve noncovalent interaction energies of open- and closed-shell dimers.
+Two recent preprints with Marek Sierka come out of this. One follows electrons in real time to [test a neural-network functional on excitation energies](/publications/#joshi2026skala). The other describes [how silver and gold nanoparticles of up to millions of atoms screen an electric field](/publications/#joshi2026screening). Earlier, with Vamsee Voora, I worked on [temporary negative ions](/publications/#ghosal2024resonances), which made the cover of JPCL, and on [weak interactions between open-shell molecules](/publications/#joshi2024rpa). The [research interests](/research/) page says where I want to take this.
 
-I trained with [Prof. Vamsee K. Voora](https://vkvoora.github.io/) at TIFR Mumbai developing density-functional and many body electronic structure methods. Currently, I am working with [Prof. Marek Sierka](https://www.cmsg.uni-jena.de/) at FSU Jena, where I develop similar methods for interesting nanomaterial applications inside [TURBOMOLE](https://www.turbomole.org/).
+I trained with [Prof. Vamsee K. Voora](https://vkvoora.github.io/) at TIFR Mumbai, where I developed density-functional and many-body methods. I now work with [Prof. Marek Sierka](https://www.cmsg.uni-jena.de/) at FSU Jena, developing methods for nanomaterials inside [TURBOMOLE](https://www.turbomole.org/).
