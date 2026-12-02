@@ -5,7 +5,7 @@ permalink: /research/
 description: The questions I work on and why they matter.
 nav: true
 nav_title: Research
-nav_order: 3
+nav_order: 1
 ---
 
 I work on how electrons in molecules and materials respond when they are disturbed, whether by light, by an electric field, by an extra electron, or by a molecule next door. Colour and chemical reactivity both follow from that response, so if we can calculate it reliably we can say a good deal about a material before anyone makes it.
